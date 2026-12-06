@@ -35,6 +35,7 @@ This repository hosts the official personal portfolio website for **Abdullah Bin
 | Project | Description | Live Link |
 | :--- | :--- | :---: |
 | 📊 **Power BI Data Analytics & Dashboards** | Interactive presentation featuring Riyadh Rental Market Analysis & Sales KPIs. Featured on LinkedIn with 50+ likes. | [Launch Flipbook ↗](https://heyzine.com/flip-book/8a69af281a.html) · [LinkedIn Post ↗](https://lnkd.in/p/dvbtuR9M) |
+| 💻 **BinTalebTech** | Software & IT solutions platform offering web apps, cloud systems, and rapid MVP development. | [Visit Site ↗](https://bintalebtech.vercel.app/) |
 | 🎓 **XP Certificate Generator** | Modern web application built to streamline and automate experience certificate generation. | [Launch App ↗](https://xp-certificate.vercel.app/) |
 | 🇸🇦 **Trip in KSA** | Interactive tourism and trip planning platform exploring destinations and activities across Saudi Arabia. | [Launch App ↗](https://trip-in-ksa.vercel.app/) |
 | 💡 **ArClaudeSkills** | Curated Arabic library of prompt engineering skills, AI workflows, and technical templates. | [Launch App ↗](https://arclaudeskills.vercel.app/) |
